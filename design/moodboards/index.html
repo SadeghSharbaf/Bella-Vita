@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Materia e gesto · BELLA VITA</title>
+  <script>
+    const base = document.createElement('base');
+    base.href = new URL(location.protocol === 'file:' ? '../../apps/web/' : '../../', location.href);
+    document.head.append(base);
+  </script>
+  <link rel="stylesheet" href="fonts.css">
+  <style>
+    :root{--ink:#242924;--paper:#f5f1e8;--line:#d6c6b3;--olive:#455644;--serif:'Cormorant Garamond',Georgia,serif;--sans:Manrope,Arial,sans-serif}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 var(--sans)}
+    main{max-width:84rem;padding:clamp(1.25rem,4vw,4rem);margin:auto}header{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:1rem}
+    header b{font:500 2rem/1 var(--serif)}header span{font-size:.875rem}
+    h1{font:500 clamp(3rem,7vw,7.5rem)/.95 var(--serif);letter-spacing:-.05em;margin:2.5rem 0}h1 i{color:var(--olive)}
+    section{display:grid;grid-template-columns:1.55fr 1fr;gap:1.5rem}figure{display:flex;flex-direction:column;margin:0}figure:first-child{grid-row:span 2}
+    img{display:block;width:100%;height:clamp(10rem,16vw,16rem);object-fit:cover}figure:first-child img{height:100%;min-height:20rem}
+    figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem;padding:.65rem 0;border-bottom:1px solid var(--line);font-size:.875rem}
+    figcaption b{font:600 1.65rem/1 var(--serif)}figcaption span{text-align:right}
+    @media(max-width:44rem){section{grid-template-columns:1fr}figure:first-child{grid-row:auto}figure:first-child img{height:19rem}img{height:14rem}}
+  </style>
+</head>
+<body>
+  <main>
+    <header><b>Bella Vita</b><span>Direzione fotografica · Milano</span></header>
+    <h1>Materia <i>e gesto.</i></h1>
+    <section aria-label="Riferimenti fotografici interni">
+      <figure><img src="public/images/hero.webp" alt="Luce naturale e architettura della spa"><figcaption><b>La casa</b><span>Volumi, pietra, luce laterale</span></figcaption></figure>
+      <figure><img src="public/images/facial.webp" alt="Cura del viso in dettaglio"><figcaption><b>La pelle</b><span>Incarnato e texture naturale</span></figcaption></figure>
+      <figure><img src="public/images/massage.webp" alt="Gesto di un massaggio"><figcaption><b>Le mani</b><span>Contatto, pressione, quiete</span></figcaption></figure>
+    </section>
+  </main>
+</body>
+</html>

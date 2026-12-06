@@ -1,0 +1,2336 @@
+{
+  "captures": [
+    {
+      "file": "onboarding-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#welcome"
+    },
+    {
+      "file": "home-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#home"
+    },
+    {
+      "file": "treatments-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#services"
+    },
+    {
+      "file": "treatment-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#service/s1"
+    },
+    {
+      "file": "membership-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#club"
+    },
+    {
+      "file": "appointments-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#visits"
+    },
+    {
+      "file": "dashboard-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#dashboard"
+    },
+    {
+      "file": "branch-selection-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#book/s1"
+    },
+    {
+      "file": "booking-specialist-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#book/s1/specialist"
+    },
+    {
+      "file": "booking-calendar-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#book/s1/calendar"
+    },
+    {
+      "file": "booking-summary-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#book/s1/summary"
+    },
+    {
+      "file": "booking-confirmation-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#success/eec35347-277e-490c-961d-466e133df705"
+    },
+    {
+      "file": "dark-theme-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#home"
+    },
+    {
+      "file": "customer-desktop.webp",
+      "width": 1440,
+      "height": 900,
+      "route": "#home"
+    },
+    {
+      "file": "layouts/desktop-treatment.webp",
+      "width": 1440,
+      "height": 900,
+      "route": "#service/s1"
+    },
+    {
+      "file": "layouts/desktop-club.webp",
+      "width": 1440,
+      "height": 900,
+      "route": "#club"
+    },
+    {
+      "file": "dashboard-desktop.webp",
+      "width": 1440,
+      "height": 900,
+      "route": "#dashboard"
+    },
+    {
+      "file": "layouts/home-320x740.webp",
+      "width": 320,
+      "height": 740,
+      "route": "#home"
+    },
+    {
+      "file": "layouts/home-390x844.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#home"
+    },
+    {
+      "file": "layouts/home-393x852.webp",
+      "width": 393,
+      "height": 852,
+      "route": "#home"
+    },
+    {
+      "file": "layouts/home-430x932.webp",
+      "width": 430,
+      "height": 932,
+      "route": "#home"
+    },
+    {
+      "file": "layouts/home-768x1024.webp",
+      "width": 768,
+      "height": 1024,
+      "route": "#home"
+    },
+    {
+      "file": "layouts/home-1024x1366.webp",
+      "width": 1024,
+      "height": 1366,
+      "route": "#home"
+    },
+    {
+      "file": "layouts/home-1440x900.webp",
+      "width": 1440,
+      "height": 900,
+      "route": "#home"
+    },
+    {
+      "file": "layouts/home-1920x1080.webp",
+      "width": 1920,
+      "height": 1080,
+      "route": "#home"
+    },
+    {
+      "file": "layouts/photo-hair.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#service/s3"
+    },
+    {
+      "file": "layouts/photo-nails.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#service/s5"
+    },
+    {
+      "file": "layouts/photo-massage.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#service/s2"
+    },
+    {
+      "file": "layouts/photo-gift.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#club"
+    },
+    {
+      "file": "layouts/photo-product.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#club"
+    },
+    {
+      "file": "layouts/photo-lifestyle.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#welcome/2"
+    }
+  ],
+  "layouts": [
+    {
+      "page": "onboarding-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Benvenuta in Bella Vita."
+      ],
+      "visibleImages": [
+        {
+          "file": "venezia.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "home-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il tuo momentodi bellezza."
+      ],
+      "visibleImages": [
+        {
+          "file": "hero-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "facial-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "treatments-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il menu dei rituali"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "treatment-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Rituale Viso Luminosità"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "membership-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "appointments-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "I tuoi appuntamenti."
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "dashboard-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il salone, oggi."
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "branch-selection-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Scegli la tua sede."
+      ],
+      "visibleImages": [
+        {
+          "file": "hero-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "venezia-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "booking-specialist-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "In quali mani?"
+      ],
+      "visibleImages": [
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "booking-calendar-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Quando vuoi venire?"
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "booking-summary-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il tuo riepilogo."
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "booking-confirmation-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Ti aspettiamo."
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "dark-theme-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Your momentof beauty."
+      ],
+      "visibleImages": [
+        {
+          "file": "hero-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "facial-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "customer-desktop",
+      "width": 1440,
+      "height": 900,
+      "pageWidth": 1425,
+      "viewport": 1440,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il tuo momentodi bellezza."
+      ],
+      "visibleImages": [
+        {
+          "file": "hero-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "massage-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "layouts/desktop-treatment",
+      "width": 1440,
+      "height": 900,
+      "pageWidth": 1425,
+      "viewport": 1440,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Rituale Viso Luminosità"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "layouts/desktop-club",
+      "width": 1440,
+      "height": 900,
+      "pageWidth": 1425,
+      "viewport": 1440,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "lifestyle-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "dashboard-desktop",
+      "width": 1440,
+      "height": 900,
+      "pageWidth": 1425,
+      "viewport": 1440,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il salone, oggi."
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "layouts/home-320x740",
+      "width": 320,
+      "height": 740,
+      "pageWidth": 320,
+      "viewport": 320,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il tuo momentodi bellezza."
+      ],
+      "visibleImages": [
+        {
+          "file": "hero-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "services",
+      "width": 320,
+      "height": 740,
+      "pageWidth": 320,
+      "viewport": 320,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il menu dei rituali"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "service/s1",
+      "width": 320,
+      "height": 740,
+      "pageWidth": 320,
+      "viewport": 320,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Rituale Viso Luminosità"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/specialist",
+      "width": 320,
+      "height": 740,
+      "pageWidth": 320,
+      "viewport": 320,
+      "smallVisibleTargets": [],
+      "headings": [
+        "In quali mani?"
+      ],
+      "visibleImages": [
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/calendar",
+      "width": 320,
+      "height": 740,
+      "pageWidth": 320,
+      "viewport": 320,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Quando vuoi venire?"
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "club",
+      "width": 320,
+      "height": 740,
+      "pageWidth": 320,
+      "viewport": 320,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "dashboard",
+      "width": 320,
+      "height": 740,
+      "pageWidth": 320,
+      "viewport": 320,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il salone, oggi."
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "layouts/home-390x844",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il tuo momentodi bellezza."
+      ],
+      "visibleImages": [
+        {
+          "file": "hero-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "services",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il menu dei rituali"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "service/s1",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Rituale Viso Luminosità"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/specialist",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "In quali mani?"
+      ],
+      "visibleImages": [
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/calendar",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Quando vuoi venire?"
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "club",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "dashboard",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il salone, oggi."
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "layouts/home-393x852",
+      "width": 393,
+      "height": 852,
+      "pageWidth": 393,
+      "viewport": 393,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il tuo momentodi bellezza."
+      ],
+      "visibleImages": [
+        {
+          "file": "hero-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "services",
+      "width": 393,
+      "height": 852,
+      "pageWidth": 393,
+      "viewport": 393,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il menu dei rituali"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "massage-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "service/s1",
+      "width": 393,
+      "height": 852,
+      "pageWidth": 393,
+      "viewport": 393,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Rituale Viso Luminosità"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/specialist",
+      "width": 393,
+      "height": 852,
+      "pageWidth": 393,
+      "viewport": 393,
+      "smallVisibleTargets": [],
+      "headings": [
+        "In quali mani?"
+      ],
+      "visibleImages": [
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/calendar",
+      "width": 393,
+      "height": 852,
+      "pageWidth": 393,
+      "viewport": 393,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Quando vuoi venire?"
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "club",
+      "width": 393,
+      "height": 852,
+      "pageWidth": 393,
+      "viewport": 393,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "dashboard",
+      "width": 393,
+      "height": 852,
+      "pageWidth": 393,
+      "viewport": 393,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il salone, oggi."
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "layouts/home-430x932",
+      "width": 430,
+      "height": 932,
+      "pageWidth": 430,
+      "viewport": 430,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il tuo momentodi bellezza."
+      ],
+      "visibleImages": [
+        {
+          "file": "hero-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "services",
+      "width": 430,
+      "height": 932,
+      "pageWidth": 430,
+      "viewport": 430,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il menu dei rituali"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "massage-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "service/s1",
+      "width": 430,
+      "height": 932,
+      "pageWidth": 430,
+      "viewport": 430,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Rituale Viso Luminosità"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/specialist",
+      "width": 430,
+      "height": 932,
+      "pageWidth": 430,
+      "viewport": 430,
+      "smallVisibleTargets": [],
+      "headings": [
+        "In quali mani?"
+      ],
+      "visibleImages": [
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/calendar",
+      "width": 430,
+      "height": 932,
+      "pageWidth": 430,
+      "viewport": 430,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Quando vuoi venire?"
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "club",
+      "width": 430,
+      "height": 932,
+      "pageWidth": 430,
+      "viewport": 430,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "dashboard",
+      "width": 430,
+      "height": 932,
+      "pageWidth": 430,
+      "viewport": 430,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il salone, oggi."
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "layouts/home-768x1024",
+      "width": 768,
+      "height": 1024,
+      "pageWidth": 753,
+      "viewport": 768,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il tuo momentodi bellezza."
+      ],
+      "visibleImages": [
+        {
+          "file": "hero-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "massage-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "hair-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "services",
+      "width": 768,
+      "height": 1024,
+      "pageWidth": 753,
+      "viewport": 768,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il menu dei rituali"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "massage-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "hair-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "body-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "service/s1",
+      "width": 768,
+      "height": 1024,
+      "pageWidth": 753,
+      "viewport": 768,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Rituale Viso Luminosità"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/specialist",
+      "width": 768,
+      "height": 1024,
+      "pageWidth": 753,
+      "viewport": 768,
+      "smallVisibleTargets": [],
+      "headings": [
+        "In quali mani?"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/calendar",
+      "width": 768,
+      "height": 1024,
+      "pageWidth": 753,
+      "viewport": 768,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Quando vuoi venire?"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "club",
+      "width": 768,
+      "height": 1024,
+      "pageWidth": 753,
+      "viewport": 768,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "lifestyle-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "dashboard",
+      "width": 768,
+      "height": 1024,
+      "pageWidth": 753,
+      "viewport": 768,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il salone, oggi."
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "layouts/home-1024x1366",
+      "width": 1024,
+      "height": 1366,
+      "pageWidth": 1009,
+      "viewport": 1024,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il tuo momentodi bellezza."
+      ],
+      "visibleImages": [
+        {
+          "file": "hero-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "massage-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "hair-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "services",
+      "width": 1024,
+      "height": 1366,
+      "pageWidth": 1009,
+      "viewport": 1024,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il menu dei rituali"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "massage-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "hair-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "body-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "lifestyle-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "service/s1",
+      "width": 1024,
+      "height": 1366,
+      "pageWidth": 1009,
+      "viewport": 1024,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Rituale Viso Luminosità"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "massage-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "hair-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "body-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/specialist",
+      "width": 1024,
+      "height": 1366,
+      "pageWidth": 1009,
+      "viewport": 1024,
+      "smallVisibleTargets": [],
+      "headings": [
+        "In quali mani?"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/calendar",
+      "width": 1024,
+      "height": 1366,
+      "pageWidth": 1009,
+      "viewport": 1024,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Quando vuoi venire?"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "club",
+      "width": 1024,
+      "height": 1366,
+      "pageWidth": 1009,
+      "viewport": 1024,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "lifestyle-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "dashboard",
+      "width": 1024,
+      "height": 1366,
+      "pageWidth": 1009,
+      "viewport": 1024,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il salone, oggi."
+      ],
+      "visibleImages": [
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "layouts/home-1440x900",
+      "width": 1440,
+      "height": 900,
+      "pageWidth": 1425,
+      "viewport": 1440,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il tuo momentodi bellezza."
+      ],
+      "visibleImages": [
+        {
+          "file": "hero-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "massage-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "services",
+      "width": 1440,
+      "height": 900,
+      "pageWidth": 1425,
+      "viewport": 1440,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il menu dei rituali"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "massage-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "service/s1",
+      "width": 1440,
+      "height": 900,
+      "pageWidth": 1425,
+      "viewport": 1440,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Rituale Viso Luminosità"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/specialist",
+      "width": 1440,
+      "height": 900,
+      "pageWidth": 1425,
+      "viewport": 1440,
+      "smallVisibleTargets": [],
+      "headings": [
+        "In quali mani?"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/calendar",
+      "width": 1440,
+      "height": 900,
+      "pageWidth": 1425,
+      "viewport": 1440,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Quando vuoi venire?"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "club",
+      "width": 1440,
+      "height": 900,
+      "pageWidth": 1425,
+      "viewport": 1440,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "lifestyle-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "dashboard",
+      "width": 1440,
+      "height": 900,
+      "pageWidth": 1425,
+      "viewport": 1440,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il salone, oggi."
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "layouts/home-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "pageWidth": 1905,
+      "viewport": 1920,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il tuo momentodi bellezza."
+      ],
+      "visibleImages": [
+        {
+          "file": "hero.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "facial.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "massage-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "services",
+      "width": 1920,
+      "height": 1080,
+      "pageWidth": 1905,
+      "viewport": 1920,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il menu dei rituali"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "massage-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "hair-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "body-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "service/s1",
+      "width": 1920,
+      "height": 1080,
+      "pageWidth": 1905,
+      "viewport": 1920,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Rituale Viso Luminosità"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/specialist",
+      "width": 1920,
+      "height": 1080,
+      "pageWidth": 1905,
+      "viewport": 1920,
+      "smallVisibleTargets": [],
+      "headings": [
+        "In quali mani?"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "book/s1/calendar",
+      "width": 1920,
+      "height": 1080,
+      "pageWidth": 1905,
+      "viewport": 1920,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Quando vuoi venire?"
+      ],
+      "visibleImages": [
+        {
+          "file": "facial.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "club",
+      "width": 1920,
+      "height": 1080,
+      "pageWidth": 1905,
+      "viewport": 1920,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "lifestyle-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "dashboard",
+      "width": 1920,
+      "height": 1080,
+      "pageWidth": 1905,
+      "viewport": 1920,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Il salone, oggi."
+      ],
+      "visibleImages": [
+        {
+          "file": "specialist-96.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "layouts/photo-hair",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Piega Signature"
+      ],
+      "visibleImages": [
+        {
+          "file": "hair-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "layouts/photo-nails",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Manicure Essenziale"
+      ],
+      "visibleImages": [
+        {
+          "file": "nails-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "layouts/photo-massage",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Massaggio Pietre Calde"
+      ],
+      "visibleImages": [
+        {
+          "file": "massage-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "layouts/photo-gift",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "layouts/photo-product",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-800.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "lifestyle-800.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    },
+    {
+      "page": "layouts/photo-lifestyle",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Un rituale tutto tuo."
+      ],
+      "visibleImages": [
+        {
+          "file": "lifestyle.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    }
+  ],
+  "audits": [
+    {
+      "screen": "onboarding-mobile",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 15,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "screen": "home-mobile",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "screen": "treatments-mobile",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "screen": "treatment-mobile",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 24,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "membership-mobile",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 23,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "screen": "appointments-mobile",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 23,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "dashboard-mobile",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 28,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "booking-branch",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 24,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "booking-specialist",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 24,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "booking-summary",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 27,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "booking-confirmation-mobile",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 26,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "home-en-dark",
+      "width": 390,
+      "theme": "dark",
+      "lang": "en",
+      "passed": 25,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "screen": "service/s1-en-dark",
+      "width": 390,
+      "theme": "dark",
+      "lang": "en",
+      "passed": 24,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "club-en-dark",
+      "width": 390,
+      "theme": "dark",
+      "lang": "en",
+      "passed": 23,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "screen": "dashboard-en-dark",
+      "width": 390,
+      "theme": "dark",
+      "lang": "en",
+      "passed": 28,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "screen": "book/s1/calendar-en-dark",
+      "width": 390,
+      "theme": "dark",
+      "lang": "en",
+      "passed": 23,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "customer-desktop",
+      "width": 1440,
+      "theme": "light",
+      "lang": "it",
+      "passed": 24,
+      "manualReview": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "screen": "dashboard-desktop",
+      "width": 1440,
+      "theme": "light",
+      "lang": "it",
+      "passed": 28,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "book/s1/branch-it-light",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 25,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "book/s1/specialist-it-light",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 25,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "book/s1/calendar-it-light",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 24,
+      "manualReview": [],
+      "violations": []
+    },
+    {
+      "screen": "system-it-light",
+      "width": 390,
+      "theme": "light",
+      "lang": "it",
+      "passed": 27,
+      "manualReview": [],
+      "violations": []
+    }
+  ],
+  "checks": [
+    "Two onboarding steps reached the customer home.",
+    "Category, text search, add/remove favourite and reload persistence.",
+    "Branch switch updates the active atelier and its customer cover.",
+    "Customer calendar export downloaded from the receipt, with matching appointment identifier and start time.",
+    "Real branch/staff/calendar/summary/confirmation flow, saved record, appointment detail, Escape and cancellation.",
+    "Reward redemption decrements the displayed balance once and persists after reload.",
+    "English and dark theme survive reload; treatment, club, calendar and dashboard checked in the alternate appearance.",
+    "Dialog focus and Escape, invalid/valid field states and reduced-motion home.",
+    "All branches and both chart periods reconcile to appointment records; event detail expands.",
+    "Keyboard Enter, Tab and Escape on customer menu, branch switcher and notification panel return visible focus to their openers.",
+    "Responsive geometry and visible image decode/alt checks at eight viewport sizes."
+  ],
+  "performance": {
+    "context": "Cold fresh Chrome profile, local loopback, mobile viewport 390x844, DPR 1, no network/CPU throttling",
+    "domContentLoadedMs": 67.39999997615814,
+    "loadEventMs": 176,
+    "observedMs": 562,
+    "lcpAtObservationMs": 172,
+    "layoutShiftSumAtObservation": 0,
+    "paint": [
+      {
+        "name": "first-paint",
+        "ms": 36
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 164
+      }
+    ],
+    "resources": [
+      {
+        "path": "/fonts.css",
+        "encodedBytes": 691,
+        "durationMs": 9.6,
+        "kind": "link"
+      },
+      {
+        "path": "/tokens.css",
+        "encodedBytes": 2322,
+        "durationMs": 9.8,
+        "kind": "link"
+      },
+      {
+        "path": "/atelier.css",
+        "encodedBytes": 29979,
+        "durationMs": 12.6,
+        "kind": "link"
+      },
+      {
+        "path": "/styles.css",
+        "encodedBytes": 36809,
+        "durationMs": 12.7,
+        "kind": "link"
+      },
+      {
+        "path": "/lounge.css",
+        "encodedBytes": 17164,
+        "durationMs": 15.6,
+        "kind": "link"
+      },
+      {
+        "path": "/operations.css",
+        "encodedBytes": 12580,
+        "durationMs": 15.7,
+        "kind": "link"
+      },
+      {
+        "path": "/app.js",
+        "encodedBytes": 16364,
+        "durationMs": 15.7,
+        "kind": "script"
+      },
+      {
+        "path": "/ui.js",
+        "encodedBytes": 5703,
+        "durationMs": 5.1,
+        "kind": "script"
+      },
+      {
+        "path": "/customer.js",
+        "encodedBytes": 10643,
+        "durationMs": 6.2,
+        "kind": "script"
+      },
+      {
+        "path": "/booking.js",
+        "encodedBytes": 8998,
+        "durationMs": 5.7,
+        "kind": "script"
+      },
+      {
+        "path": "/calendar-file.js",
+        "encodedBytes": 1419,
+        "durationMs": 4.7,
+        "kind": "script"
+      },
+      {
+        "path": "/lounge.js",
+        "encodedBytes": 8797,
+        "durationMs": 7.2,
+        "kind": "script"
+      },
+      {
+        "path": "/studio.js",
+        "encodedBytes": 18541,
+        "durationMs": 7.3,
+        "kind": "script"
+      },
+      {
+        "path": "/model.js",
+        "encodedBytes": 4542,
+        "durationMs": 10,
+        "kind": "script"
+      },
+      {
+        "path": "/catalogue.js",
+        "encodedBytes": 5122,
+        "durationMs": 10.1,
+        "kind": "script"
+      },
+      {
+        "path": "/photographs.js",
+        "encodedBytes": 4231,
+        "durationMs": 6,
+        "kind": "script"
+      },
+      {
+        "path": "/locales.js",
+        "encodedBytes": 15765,
+        "durationMs": 6.7,
+        "kind": "script"
+      },
+      {
+        "path": "/icons.js",
+        "encodedBytes": 3869,
+        "durationMs": 7.1,
+        "kind": "script"
+      },
+      {
+        "path": "/lounge-copy.js",
+        "encodedBytes": 1186,
+        "durationMs": 4.9,
+        "kind": "script"
+      },
+      {
+        "path": "/public/editorial/hero-480.webp",
+        "encodedBytes": 26374,
+        "durationMs": 3.3,
+        "kind": "img"
+      },
+      {
+        "path": "/public/fonts/manrope-latin-normal.woff2",
+        "encodedBytes": 24836,
+        "durationMs": 79.5,
+        "kind": "css"
+      },
+      {
+        "path": "/public/fonts/cormorant-garamond-latin-normal.woff2",
+        "encodedBytes": 37640,
+        "durationMs": 81.8,
+        "kind": "css"
+      },
+      {
+        "path": "/public/fonts/cormorant-garamond-latin-italic.woff2",
+        "encodedBytes": 39260,
+        "durationMs": 84.7,
+        "kind": "css"
+      },
+      {
+        "path": "/public/editorial/facial-480.webp",
+        "encodedBytes": 29966,
+        "durationMs": 6.5,
+        "kind": "img"
+      },
+      {
+        "path": "/public/editorial/massage-160.webp",
+        "encodedBytes": 8226,
+        "durationMs": 8.8,
+        "kind": "img"
+      },
+      {
+        "path": "/public/editorial/hair-160.webp",
+        "encodedBytes": 7204,
+        "durationMs": 10.8,
+        "kind": "img"
+      },
+      {
+        "path": "/public/editorial/product-160.webp",
+        "encodedBytes": 7030,
+        "durationMs": 10.9,
+        "kind": "img"
+      },
+      {
+        "path": "/public/brand.svg",
+        "encodedBytes": 364,
+        "durationMs": 3.4,
+        "kind": "other"
+      }
+    ]
+  },
+  "errors": [],
+  "geometryIssues": [],
+  "browser": "Chrome/158.0.8127.108",
+  "recording": {
+    "frames": 95,
+    "durationSeconds": 5.5,
+    "method": "Chromium Page.startScreencast, JPEG frames encoded to animated WebP"
+  }
+}

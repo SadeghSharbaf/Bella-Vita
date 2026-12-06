@@ -1,0 +1,223 @@
+/* The customer lounge composes a full-width mobile cover independently of
+   the desktop text-and-photograph spread. Operational views keep their grid. */
+main:has(> .lounge) {
+  width: min(100%, 112rem);
+  max-width: none;
+  padding: 0 0 calc(4rem + env(safe-area-inset-bottom));
+}
+.lounge {
+  --margin: clamp(1.25rem, 4.4vw, 5rem);
+  --row-gap: clamp(1.25rem, 2.8vw, 3rem);
+  color: var(--fg);
+}
+.lounge h1, .lounge h2, .lounge h3 { margin: 0; color: inherit }
+.lounge a:focus-visible, .lounge button:focus-visible { outline-offset: -3px }
+.lounge figure { margin: 0 }
+.lounge picture { display: block; width: 100%; height: 100% }
+.lounge img { display: block; width: 100%; height: 100%; object-fit: cover }
+.lh-caption { display: block; color: var(--muted); font: 650 .77rem/1.45 var(--ui); letter-spacing: .085em; text-transform: uppercase }
+.lh-greeting { display: flex; align-items: center; gap: .75rem; color: var(--accent); font: 600 .94rem/1.4 var(--ui) }
+.lh-greeting::before { content: ""; display: block; width: 2rem; height: 1px; background: currentColor; opacity: .7 }
+.lh-opener { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.24fr); margin: clamp(1rem, 1.9vw, 2rem) var(--margin) 0; min-height: 21rem }
+.lh-letter { display: flex; align-items: center; padding: 1.5rem 1.5rem 1.75rem 0 }
+.lh-letter h1 { font-size: clamp(3.75rem, 5.55vw, 6.4rem); line-height: .96; letter-spacing: -.052em; margin: 1.1rem 0 1.1rem }
+.lh-letter h1 em { color: var(--accent) }
+.lh-invitation { max-width: 24rem; color: var(--muted); font-size: 1rem; line-height: 1.65 }
+.lh-cta { min-height: 46px; display: inline-flex; gap: .65rem; align-items: center; justify-content: center; padding: .8rem 1.35rem; background: var(--accent); color: var(--on-accent); font: 650 .94rem/1.2 var(--ui); border-radius: var(--r1); transition: background var(--motion) }
+.lh-cta:hover { background: color-mix(in srgb, var(--accent) 89%, var(--fg)) }
+.lh-letter .lh-cta { margin-top: 1.55rem }
+.lh-cover { position: relative; isolation: isolate; overflow: hidden; min-height: clamp(21rem, 27vw, 29rem); background: var(--olive) }
+.lh-cover > img, .lh-cover > picture { position: absolute; inset: 0; z-index: -2 }
+.lh-cover::after { content: ""; position: absolute; z-index:-1; inset: auto 0 0; height: 30%; pointer-events: none; background: linear-gradient(transparent, var(--hero-shade)) }
+.lh-cover-caption { position:absolute; inset:auto 1rem .5rem 1.25rem; display:flex; align-items:center; justify-content:space-between; color: var(--white); gap:1rem }
+.lh-cover-caption > span { display:inline-flex; align-items:center; gap:.45rem; font-size:.84rem; font-weight:550 }
+.lh-turn { display: inline-flex; gap: .45rem; align-items:center; justify-content:center; min-height:44px; min-width:62px; color:var(--white); font-variant-numeric:tabular-nums; font-size:.81rem }
+.lh-turn i { font-style:normal; opacity:.65; padding:0 .25em }
+.lh-turn:hover { text-decoration:underline }
+.lh-appointment {
+  margin: 1.35rem var(--margin) 0; padding: 1.05rem 1.45rem;
+  display: grid; grid-template-columns: auto minmax(0,1.35fr) minmax(0,.68fr) minmax(0,.64fr) auto;
+  gap: clamp(.85rem, 2.2vw, 2rem); align-items:center;
+  background: var(--subtle); border-left: 2px solid var(--sage);
+}
+.lh-date { display: inline-flex; align-items: center; flex-direction: column; min-width: 3.2rem; padding-right: 1.35rem; border-right: 1px solid var(--rule) }
+.lh-date b { font:500 2.6rem/.95 var(--display); letter-spacing:-.04em }
+.lh-date span { font-size:.75rem; font-weight:650; text-transform:uppercase; letter-spacing:.075em }
+.lh-appointment-name h2 { font-size:clamp(1.45rem,1.9vw,2.1rem); line-height:1.04; margin-top:.32rem }
+.lh-appointment-meta { display: grid; gap: .18rem }
+.lh-appointment-meta span, .lh-practitioner { display: inline-flex; align-items: center; gap:.45rem; color: var(--muted); font-size:.875rem; line-height:1.55 }
+.lh-manage, .lh-discreet { display:inline-flex; align-items:center; gap:.35rem; min-height:44px; width:fit-content; color:var(--accent); font:650 .875rem/1.35 var(--ui) }
+.lh-manage:hover span, .lh-discreet:hover { text-decoration:underline; text-underline-offset:.25em }
+.lh-empty { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap }
+.lh-empty > div { display:flex; align-items:center; gap:.7rem }
+.lh-discovery { margin:clamp(2rem,3.8vw,4.2rem) var(--margin) 0 }
+.lh-section-top { display:flex; align-items:center; justify-content:space-between; gap:1rem }
+.lh-section-top h2 { font-size:clamp(2.15rem,3.4vw,3.7rem); letter-spacing:-.045em }
+.lh-section-top .lh-discreet { flex-shrink:0 }
+.lh-categories { display:flex; gap:clamp(.65rem,1.6vw,1.5rem); margin:.6rem 0 1.15rem; overflow-x:auto; scrollbar-width:thin; padding: .2rem 0; border-bottom:1px solid var(--rule) }
+.lh-filter { position:relative; flex:none; display:inline-flex; align-items:center; justify-content:center; gap:.45rem; padding:.45rem .14rem; min-height:44px; color:var(--muted); font-size:.9rem; font-weight:550 }
+.lh-filter:hover,.lh-filter.is-current { color:var(--accent) }
+.lh-filter.is-current { font-weight:750 }
+.lh-filter.is-current::after { position:absolute; content:""; inset:auto 0 -.19rem; border-bottom:2px solid currentColor }
+.lh-filter-icon { display:inline-flex; align-items:center; justify-content:center }
+.lh-treatments { display:grid; grid-template-columns:1.25fr 1fr; gap:0 var(--row-gap) }
+.lh-treatment { min-width:0; position:relative; border-bottom:1px solid var(--rule) }
+.lh-treatment-link { min-width:0; height:100%; display:grid; grid-template-columns:42% 1fr; align-items:center; gap:1.35rem; padding:.75rem 0 }
+.lh-treatment-link:hover h3, .lh-family-list a:hover h3, .lh-journal:hover h2 { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.16em }
+.lh-treatment-photo, .lh-family-photo, .lh-journal-photo, .lh-wellphoto { display:block; min-width:0; overflow:hidden; background:var(--subtle) }
+.lh-treatment-photo { height:clamp(6.6rem,9.5vw,10rem) }
+.lh-treatment-info { display:block; padding-right:2.55rem }
+.lh-treatment h3 { font-size:clamp(1.5rem,2vw,2.25rem); margin:.25rem 0 .45rem; line-height:1.06 }
+.lh-price { display:flex; align-items:center; gap:.6rem; color:var(--muted); font-size:.9rem; font-variant-numeric:tabular-nums }
+.lh-price strong { color:var(--fg); font-weight:650 }
+.lh-save { position:absolute; right:0; top:50%; transform:translateY(-50%); display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; color:var(--accent) }
+.lh-save:active:not(:disabled) { transform:translateY(-50%) scale(.97) }
+.lh-save.is-saved svg { fill:currentColor }
+.lh-save:hover { background:var(--subtle) }
+.lh-lead { grid-row:span 2; border:0 }
+.lh-lead .lh-treatment-link { display:block; padding:0 }
+.lh-lead .lh-treatment-photo { height: clamp(13.5rem,16vw,18rem) }
+.lh-lead .lh-treatment-info { padding:.85rem 3.1rem 0 0 }
+.lh-lead .lh-save { top:auto; bottom:.75rem; transform:none }
+.lh-lead .lh-save:active { transform:scale(.97) }
+.lh-family { display:grid; grid-template-columns:1fr 1.6fr; gap:var(--row-gap) }
+.lh-family-photo { max-height:24rem }
+.lh-family-list { min-width:0 }
+.lh-line { position:relative; padding:.9rem 3.5rem .9rem 0; border-bottom:1px solid var(--rule) }
+.lh-line h3 { margin:0 0 .35rem; font-size:clamp(1.45rem,2vw,2rem) }
+.lh-footnotes { display:grid; grid-template-columns:1fr 1fr; margin:clamp(2rem,3.4vw,4rem) var(--margin); gap:var(--row-gap) }
+.lh-journal, .lh-clubstrip { display:flex; align-items:center; gap:1rem; padding:1.25rem; min-width:0 }
+.lh-journal { padding:0; border-block:1px solid var(--rule) }
+.lh-journal-photo { width:27%; height:7rem; flex:none }
+.lh-journal > .icon,.lh-clubstrip > .icon { margin-left:auto; flex:none }
+.lh-journal h2,.lh-clubstrip h2 { margin-top:.3rem; font-size:clamp(1.45rem,2vw,2.25rem) }
+.lh-clubstrip { background:var(--club); color:var(--ivory) }
+.lh-clubstrip .lh-caption { color:var(--gold) }
+.lh-club-icon { color:var(--gold) }
+.lh-club-balance { margin-left:auto; font-size:.88rem; font-variant-numeric:tabular-nums; font-weight:600 }
+.lh-clubstrip > .icon { margin-left:0 }
+.lh-welcome { background:var(--selected); padding:clamp(1.4rem,3vw,3rem) var(--margin); display:grid; grid-template-columns:.75fr 1.25fr; column-gap:var(--row-gap); align-items:center }
+.lh-b-heading h1 { margin:.5rem 0; font:500 clamp(3.2rem,5.5vw,6rem)/1.02 var(--ui); letter-spacing:-.075em }
+.lh-b-heading .lh-caption { color:var(--fg) }
+.lh-wellcard { grid-column:2; grid-row:span 2; display:grid; grid-template-columns:.85fr 1.12fr; background:var(--surface); align-self:stretch }
+.lh-wellphoto { min-height:15rem; position:relative }
+.lh-wellphoto > img,.lh-wellphoto > picture { position:absolute; inset:0 }
+.lh-wellcopy { display:flex; flex-direction:column; justify-content:center; padding:clamp(1.2rem,2vw,2.3rem) }
+.lh-wellcopy h2 { font-size:clamp(1.9rem,3vw,3.2rem); line-height:1.02; margin:.6rem 0 }
+.lh-wellcopy p { font-size:.875rem; line-height:1.5 }
+.lh-wellcopy .lh-discreet { margin-top:.3rem }
+.lh-quick { display:flex; gap:.85rem; align-items:center; flex-wrap:wrap }
+.lh-quick > a:not(.lh-cta) { display:inline-flex; gap:.45rem; align-items:center; padding:.75rem; min-height:44px; font-size:.9rem; font-weight:650 }
+.lh-visual-categories { border:0; gap:clamp(.9rem,2vw,2rem); margin:1.1rem 0 }
+.lh-visual-categories .lh-filter { flex-direction:column; font-size:.85rem; gap:.4rem }
+.lh-visual-categories .lh-filter-icon { height:4rem; width:4rem; border-radius:50%; overflow:hidden; background:var(--subtle) }
+.lh-visual-categories .is-current .lh-filter-icon { outline:2px solid var(--accent); outline-offset:2px }
+.lh-visual-categories .is-current::after { display:none }
+.lounge-b .lh-treatments { grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--row-gap) }
+.lounge-b .lh-treatment { grid-row:auto; border:0 }
+.lounge-b .lh-treatment-link { display:block; padding:0 }
+.lounge-b .lh-treatment-photo { height:clamp(9rem,17vw,17rem) }
+.lounge-b .lh-treatment-info { padding:.85rem 2.5rem 0 0 }
+.lounge-b .lh-treatment .lh-save { top:auto; bottom:.5rem; transform:none }
+.lh-private { background:var(--club); color:var(--ivory); padding:clamp(2rem,4vw,4.5rem) var(--margin); display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.95fr); align-items:center; gap:0 var(--row-gap) }
+.lh-private-intro .lh-greeting { color:var(--gold) }
+.lh-private h1 { font-size:clamp(3.4rem,6.6vw,7.5rem); margin:1rem 0 }
+.lh-private h1 em { color:var(--gold) }
+.lh-private p { color:var(--ivory); max-width:29ch; font-size:1.05rem; line-height:1.5 }
+.lh-pass { position:relative; display:block; width:100%; min-height:14rem; aspect-ratio:2.2; border-radius:var(--r2); overflow:hidden; isolation:isolate; border:1px solid color-mix(in srgb,var(--gold) 55%,transparent); background:var(--ink) }
+.lh-pass-image { position:absolute; inset:0 0 0 42%; z-index:-2 }
+.lh-pass-image::after { content:""; position:absolute; inset:0; background:linear-gradient(to right,var(--ink),transparent 40%) }
+.lh-pass-info { display:flex; height:100%; position:relative; flex-direction:column; align-items:flex-start; padding:clamp(1.1rem,2vw,2.25rem); color:var(--ivory); font-size:.875rem; font-weight:600 }
+.lh-pass-info .lh-caption,.lh-number { color:var(--gold) }
+.lh-signature { display:inline-block; font:500 clamp(3rem,4.3vw,5.15rem)/1 var(--display); flex:1; padding:.4rem 0; color:var(--gold) }
+.lh-signature i { margin-left:-.29em }
+.lh-number { font-size:.76rem; letter-spacing:.1em; margin-top:.18rem }
+.lh-passnav { grid-column:2; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.3rem 1rem; margin-top:.55rem }
+.lh-passnav a { display:inline-flex; align-items:center; gap:.4rem; min-height:44px; color:var(--ivory); font-size:.9rem; font-weight:550 }
+.lh-passnav a:hover { text-decoration:underline }
+.lh-private a:focus-visible,.lh-cover button:focus-visible,.lh-clubstrip:focus-visible { outline:2px solid var(--ivory) }
+@media(max-width:68rem) {
+  .lh-appointment { grid-template-columns:auto minmax(0,1fr) auto auto; column-gap:1rem }
+  .lh-practitioner { grid-column:2; grid-row:2 }
+  .lh-appointment:not(.lh-empty) { row-gap:.25rem }
+  .lh-date,.lh-appointment-meta,.lh-manage { grid-row:span 2 }
+  .lh-letter h1 { font-size:clamp(3.2rem,5.9vw,4.2rem) }
+  .lh-treatment-info { padding-right:1.8rem }
+  .lh-welcome { grid-template-columns:1fr 1.15fr }
+}
+@media(max-width:47rem) {
+  main:has(> .lounge) { padding-bottom:calc(5rem + env(safe-area-inset-bottom)) }
+  .lh-opener { display:grid; grid-template-columns:1fr; margin:0; isolation:isolate; min-height:clamp(22rem,43svh,27rem); position:relative }
+  .lh-cover, .lh-letter { grid-area:1/1 }
+  .lh-cover { z-index:-1; min-height:0 }
+  .lh-cover::after { inset:0; height:auto; background:linear-gradient(to top, color-mix(in srgb,var(--ink) 85%,transparent) 0%, color-mix(in srgb,var(--ink) 39%,transparent) 56%, transparent 95%) }
+  .lh-cover-caption { inset:auto .6rem .5rem auto }
+  .lh-cover-caption > span { display:none }
+  .lh-letter { align-items:flex-end; padding:2rem var(--margin); color:var(--ivory); pointer-events:none }
+  .lh-letter > div { width:100% }
+  .lh-letter h1 { font-size:clamp(3.35rem,12.5vw,4.4rem); line-height:.94; margin:.7rem 0 1.25rem }
+  .lh-letter h1 em,.lh-letter .lh-greeting { color:var(--ivory) }
+  .lh-letter .lh-cta { margin:0; color:var(--ink); background:var(--ivory); pointer-events:auto }
+  .lh-invitation { display:none }
+  .lh-appointment { position:relative; margin:0; padding:1.15rem var(--margin); border-left:0; display:grid; grid-template-columns:auto 1fr 2rem; gap:.35rem .95rem }
+  .lh-appointment:not(.lh-empty) { row-gap:.24rem }
+  .lh-date { grid-column:1; grid-row:1/4; min-width:3rem; padding-right:1rem }
+  .lh-date b { font-size:2.5rem }
+  .lh-appointment-name { grid-column:2; grid-row:1 }
+  .lh-appointment-name h2 { font-size:1.53rem; margin-top:.2rem }
+  .lh-appointment-meta { grid-row:2; grid-column:2; display:flex; flex-wrap:wrap; gap:0 .7rem }
+  .lh-appointment-meta span, .lh-practitioner { font-size:.79rem; line-height:1.5 }
+  .lh-appointment-meta .icon,.lh-practitioner .icon { display:none }
+  .lh-appointment-meta span + span::before { content:"·"; margin-left:-.3rem }
+  .lh-practitioner { grid-column:2; grid-row:3 }
+  .lh-manage { grid-column:3; grid-row:1/4; width:44px; justify-content:center; justify-self:end }
+  .lh-manage span { display:none }
+  .lh-empty { display:flex }
+  .lh-discovery { margin-top:1.85rem }
+  .lh-section-top { gap:.6rem }
+  .lh-section-top h2 { font-size:clamp(1.85rem,7.3vw,2.65rem) }
+  .lh-section-top .lh-discreet { font-size:.85rem }
+  .lh-categories { margin:.25rem calc(-1 * var(--margin)) .95rem 0; padding-right:var(--margin); scrollbar-width:none; gap:1.15rem }
+  .lh-categories::-webkit-scrollbar { display:none }
+  .lh-filter { font-size:.875rem }
+  .lh-treatments { display:flex; flex-direction:column; gap:0 }
+  .lh-treatment-photo { height:5.7rem }
+  .lh-treatment-link { grid-template-columns:6.7rem 1fr; gap:1rem; padding:.85rem 0 }
+  .lh-treatment h3 { margin:.12rem 0 .3rem; font-size:1.45rem }
+  .lh-lead .lh-treatment-photo { height:auto; aspect-ratio:1.9 }
+  .lh-lead .lh-treatment-info { padding:.8rem 3.2rem .8rem 0 }
+  .lh-lead { border-bottom:1px solid var(--rule) }
+  .lh-lead h3 { font-size:1.8rem }
+  .lh-family { display:block }
+  .lh-family-photo { height:11rem }
+  .lh-footnotes { display:flex; flex-direction:column; gap:1.2rem }
+  .lh-clubstrip { padding:1.15rem .95rem; gap:.7rem }
+  .lh-welcome { display:block; padding:1.4rem var(--margin) 1.15rem }
+  .lh-b-heading h1 { font-size:2.8rem; margin:.4rem 0 1rem }
+  .lh-wellcard { grid-template-columns:.8fr 1.2fr }
+  .lh-wellphoto { min-height:10.7rem }
+  .lh-wellcopy { padding:.9rem .85rem }
+  .lh-wellcopy h2 { font-size:1.65rem; margin:.28rem 0 .5rem }
+  .lh-wellcopy p,.lh-wellcopy .lh-caption { font-size:.78rem }
+  .lh-wellcopy .lh-discreet { margin:0 }
+  .lh-quick { justify-content:flex-start; margin-top:.85rem; gap:.4rem }
+  .lh-quick > a:not(.lh-cta) { font-size:.85rem }
+  .lh-visual-categories { margin:.6rem calc(-1 * var(--margin)) 1rem 0; gap:1.05rem }
+  .lh-visual-categories .lh-filter-icon { height:3.4rem; width:3.4rem }
+  .lounge-b .lh-treatments { display:flex; flex-direction:column; gap:1.2rem }
+  .lounge-b .lh-treatment-photo { height:auto; aspect-ratio:1.85 }
+  .lounge-b .lh-treatment-info { padding:.8rem 3.2rem .55rem 0 }
+  .lh-private { display:block; padding:1.45rem var(--margin) .6rem }
+  .lh-private h1 { margin:.5rem 0; font-size:clamp(3.2rem,13vw,4rem) }
+  .lh-private p { font-size:.94rem; max-width:34ch }
+  .lh-pass { margin:1.1rem 0 0; min-height:0; aspect-ratio:2.05 }
+  .lh-pass-info { padding:1rem 1.15rem }
+  .lh-signature { font-size:3.15rem }
+  .lh-passnav { margin-top:.35rem }
+}
+@media(max-width:23rem) {
+  .lounge { --margin:1rem }
+  .lh-appointment { column-gap:.6rem; grid-template-columns:auto 1fr 1.5rem }
+  .lh-quick .lh-cta { padding:.75rem .85rem }
+  .lh-quick > a:not(.lh-cta) { padding:.5rem }
+}

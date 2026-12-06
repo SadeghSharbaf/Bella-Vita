@@ -1,0 +1,106 @@
+/* The membership pass uses live type and a line engraving on a forest surface.
+   Actual packaging is confined to the separate gift balance further down. */
+.bv-club { max-width: 83rem; margin-inline: auto }
+.bv-club-title { margin-bottom: clamp(1.3rem, 2.45vw, 2.5rem) }
+.bv-club-title h1 { margin: .2em 0 0; font-size: clamp(2.7rem, 4.65vw, 5rem); letter-spacing: -.05em }
+.bv-club-spread, .bv-club-benefits { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; gap: clamp(1.7rem, 5vw, 6rem) }
+.bv-card-entry { max-width: 42rem; width: 100% }
+.bv-pass-trigger { display: block; width: 100%; padding: 0; text-align: left; color: var(--fg); border-radius: var(--r2) }
+.bv-card {
+  position: relative; display: flex; flex-direction: column; isolation: isolate;
+  justify-content: space-between; aspect-ratio: 1.8; min-height: 12.25rem;
+  overflow: hidden; width: 100%; border-radius: clamp(.65rem, 1vw, 1rem);
+  border: 1px solid var(--club); container-type: inline-size;
+  color: var(--ivory); background-color: var(--club);
+  background-image:
+    repeating-linear-gradient(124deg, transparent 0 2px, color-mix(in srgb, var(--gold) 3%, transparent) 2px 3px),
+    linear-gradient(118deg, var(--forest-light), var(--club) 48%, color-mix(in srgb, var(--club) 62%, var(--ink)));
+}
+.bv-card::after {
+  content: ""; pointer-events: none; position: absolute; z-index: -1;
+  inset: .56rem; border: 1px solid color-mix(in srgb, var(--gold) 48%, transparent);
+  border-radius: .4rem;
+}
+.bv-engraving { position: absolute; z-index: -1; right: 4%; top: 19%; width: 42%; height: 57%; pointer-events: none; opacity: .55; color: var(--gold) }
+.bv-engraving .branch-art { position: static; width: 100%; height: 100%; transform: rotate(9deg); color: inherit; opacity: 1 }
+.bv-card-top, .bv-card-foot { display: flex; justify-content: space-between; align-items: center; gap: .75rem; margin-inline: 7% }
+.bv-card-top { padding-top: 6.5% }
+.bv-wordmark { font: 500 clamp(1.45rem, 7.3cqw, 3rem)/.95 var(--display); letter-spacing: -.07em }
+.bv-card-tier { display: inline-flex; gap: .38rem; align-items: center; font: 650 clamp(.75rem, 2.7cqw, .96rem)/1.2 var(--ui); color: var(--gold) }
+.bv-card-script { padding-left: 7%; display: block; font: italic 400 clamp(3.55rem, 16.8cqw, 6.7rem)/.85 var(--display); letter-spacing: -.06em }
+.bv-card-foot { align-items: end; padding-bottom: 6.5% }
+.bv-card-foot > span:last-child { text-align: right }
+.bv-card-foot small { display: block; font: 550 clamp(.71rem, 2.4cqw, .84rem)/1.4 var(--ui); color: var(--gold) }
+.bv-card-foot strong { display: block; margin-top: .13rem; font: 600 clamp(.875rem, 3.2cqw, 1.15rem)/1.35 var(--ui); font-variant-numeric: tabular-nums }
+.bv-present { min-height: 46px; display: flex; align-items: center; gap: .6rem; padding: .6rem 0; color: var(--accent); font: 650 .92rem/1.35 var(--ui) }
+.bv-present .icon:last-child { margin-left: auto }
+.bv-pass-trigger:hover .bv-present { text-decoration: underline; text-underline-offset: .22em }
+.bv-pass-trigger:active { transform: translateY(1px) }
+.bv-point-column { border-block: 1px solid var(--rule) }
+.bv-account { padding: clamp(1.3rem, 2vw, 2.25rem) 0 1.15rem }
+.bv-account h2, .bv-rewards h2 { font-size: clamp(2rem, 3.2vw, 3.1rem); line-height: 1.04 }
+.bv-account dl { margin: 0 }
+.bv-account dd { margin: 0; font-variant-numeric: tabular-nums }
+.bv-spendable { display: flex; flex-direction: column-reverse; gap: .25rem; padding: 1.15rem 0 1.2rem }
+.bv-spendable dd { font: 500 clamp(2.65rem, 4.1vw, 4.25rem)/1 var(--ui); letter-spacing: -.065em; color: var(--accent) }
+.bv-spendable dt,.bv-earned dt,.bv-remaining { font-size: .9rem; line-height: 1.45; color: var(--muted) }
+.bv-earned { display: flex; gap: 1rem; align-items: baseline; justify-content: space-between; border-top: 1px solid var(--rule); padding-top: .9rem }
+.bv-earned dd { color: var(--fg); font-weight: 750 }
+.bv-account progress { display: block; width: 100%; margin: .55rem 0 .45rem; height: .33rem; border: 0; border-radius: 1px; overflow: hidden; appearance: none; background: var(--rule); color: var(--accent) }
+.bv-account progress::-webkit-progress-bar { background: var(--rule) }
+.bv-account progress::-webkit-progress-value { background: var(--accent) }
+.bv-account progress::-moz-progress-bar { background: var(--accent) }
+.bv-remaining { margin: 0 }
+.bv-history { border-top: 1px solid var(--rule) }
+.bv-history summary { display: flex; justify-content: space-between; align-items: center; min-height: 48px; font-size: .94rem; font-weight: 650; color: var(--accent); cursor: pointer; list-style: none }
+.bv-history summary::-webkit-details-marker { display:none }
+.bv-history[open] summary .icon { transform: rotate(180deg) }
+.bv-history dl { margin: 0 0 .55rem }
+.bv-history dl div { display: flex; justify-content: space-between; gap: .75rem; padding: .45rem 0; font-size: .9rem }
+.bv-history dd { margin: 0; font-variant-numeric: tabular-nums; font-weight: 650 }
+.bv-club-benefits { margin-top: clamp(2rem, 4vw, 4rem) }
+.bv-rewards ul { list-style: none; padding: 0; margin: .85rem 0 0 }
+.bv-rewards li { display: grid; grid-template-columns: 2rem 1fr auto; align-items: center; gap: .85rem; padding: 1rem 0; border-bottom: 1px solid var(--rule) }
+.bv-reward-mark { display: inline-flex; align-items: center; justify-content: center; color: var(--accent) }
+.bv-rewards li h3 { font-size: clamp(1.4rem, 2vw, 2rem); margin: 0 0 .23rem }
+.bv-rewards li > div > span { color: var(--muted); font: 550 .84rem/1.4 var(--ui); font-variant-numeric: tabular-nums }
+.bv-reward-action { color: var(--accent); font-weight: 650; font-size: .9rem; min-width: 44px; min-height: 44px; max-width: 9.5rem; text-decoration: underline; text-underline-offset: .22em }
+.bv-reward-action:disabled { opacity: 1; text-decoration: none; color: var(--muted); font-size: .82rem; font-weight: 500 }
+.bv-gift { display:grid; grid-template-columns: minmax(0, .85fr) minmax(0,1.15fr); align-items: stretch; background:var(--subtle) }
+.bv-gift-image { min-height: 11rem; overflow:hidden; position:relative }
+.bv-gift-image img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover }
+.bv-gift > div:nth-child(2) { align-self:center; padding:1.15rem }
+.bv-gift h2 { margin:.4rem 0 .65rem; font-size:clamp(1.6rem,2.4vw,2.35rem) }
+.bv-gift p,.bv-offer p { font-size:.94rem }
+.bv-gift b { color: var(--fg) }
+.bv-offer { margin-top:1.25rem }
+.bv-offer h3 { font-size:1.6rem; margin:0 0 .4rem }
+dialog:has(.bv-credential) { width:min(32rem,94vw); max-height: min(94dvh,52rem); border:0; padding:clamp(1.15rem, 2.3vw, 2rem); background:var(--bg); color:var(--fg); overscroll-behavior:contain }
+.bv-credential .bv-card { min-height:0 }
+.bv-code-block { padding:1.1rem 0 1.3rem; text-align:center; margin-top:1.25rem; background:var(--surface); border-block:1px solid var(--rule) }
+.bv-code-block > span { display:block; font-size:.84rem; color:var(--muted) }
+.bv-code-block > strong { display:block; margin-top:.4rem; font:600 1.95rem/1.1 var(--ui); color:var(--fg); font-variant-numeric:tabular-nums; letter-spacing:.12em }
+.bv-demo-label { display:flex; align-items:center; gap:.45rem; justify-content:center; margin:1.15rem 0 .3rem; font:650 .9rem var(--ui); color:var(--accent) }
+.bv-demo-note { margin:0 auto; max-width:37ch; text-align:center; font-size:.875rem; line-height:1.5 }
+.avatar.bv-initials { display:inline-grid; place-items:center; overflow:hidden; flex:none; background:var(--selected); color:var(--accent); font-family:var(--ui); font-weight:650; object-fit:unset }
+@media(max-width:50rem) {
+  .bv-club-spread, .bv-club-benefits { grid-template-columns: minmax(0,1fr); gap:1.15rem }
+  .bv-card-entry { max-width:none }
+  .bv-card { min-height:0 }
+  .bv-present { min-height:44px }
+  .bv-point-column { border-bottom:0 }
+  .bv-account { padding:1rem 0 }
+  .bv-account h2 { font-size:1.9rem }
+  .bv-spendable { padding:.65rem 0 .8rem; gap:.1rem }
+  .bv-spendable dd { font-size:2.55rem }
+  .bv-earned { padding-top:.7rem }
+  .bv-remaining { font-size:.82rem }
+  .bv-history { border-bottom:1px solid var(--rule) }
+  .bv-club-benefits { margin-top:1.8rem; gap:1.6rem }
+  .bv-rewards li { grid-template-columns:1.5rem 1fr auto; gap:.65rem; padding:.85rem 0 }
+  .bv-reward-action { max-width:6.5rem }
+  .bv-demo-note { padding-bottom:.25rem }
+}
+@media(max-width:38rem) {
+  dialog:has(.bv-credential) { position:fixed; inset:auto 0 0; margin:0; width:100%; max-width:none; padding:1rem 1.25rem calc(1.35rem + var(--safe-bottom)); border-radius:var(--r3) var(--r3) 0 0 }
+}

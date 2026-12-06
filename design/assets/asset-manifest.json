@@ -1,0 +1,827 @@
+{
+  "archive": {
+    "filename": "BELLA-VITA-WebP-Assets.zip",
+    "sha256": "f169db6599b59f5c7de1b5e875a08737844a0660901ee1bb04c6e4cf713bc06e",
+    "provenance": "Fotografie editoriali generate, fornite dal committente per il marchio fittizio Bella Vita."
+  },
+  "supplied": [
+    {
+      "id": "hero",
+      "originalFilename": "milano-brera.webp",
+      "path": "design/assets/interiors/milano-brera.webp",
+      "category": "interiors",
+      "subject": "Cabina in travertino con lettino, lampada a cupola e vaso di rami davanti all’arco.",
+      "width": 1448,
+      "height": 1086,
+      "aspectRatio": "1448/1086",
+      "bytes": 186292,
+      "sha256": "1c38e780b1d368c90c5ba975b1b6eefd353ee98fb83a2af7d031323fb2ff750c",
+      "source": "BELLA-VITA-WebP-Assets.zip",
+      "intendedScreens": [
+        "Home di Brera",
+        "Selettore sedi",
+        "Atmosfera della scheda contorno occhi"
+      ],
+      "displayExamplesCssPx": [
+        "390 × 290",
+        "720 × 500",
+        "1440 × 620"
+      ],
+      "recommendedCrop": "Panoramica o fotogramma verticale. Conservare il lettino a destra e almeno un arco.",
+      "focalPointPercent": {
+        "x": 60,
+        "y": 55
+      },
+      "alt": {
+        "it": "Cabina in travertino con lettino, lampada a cupola e vaso di rami davanti all’arco.",
+        "en": "Travertine treatment room with a massage bed, dome lamp and branches beside an arch."
+      },
+      "usageStatus": "Selezionata per il prototipo locale",
+      "runtimePath": "apps/web/public/editorial/hero.webp",
+      "derivatives": [
+        {
+          "path": "apps/web/public/editorial/hero-160.webp",
+          "width": 160,
+          "height": 120,
+          "bytes": 4684
+        },
+        {
+          "path": "apps/web/public/editorial/hero-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 26374
+        },
+        {
+          "path": "apps/web/public/editorial/hero-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 57752
+        }
+      ]
+    },
+    {
+      "id": "venezia",
+      "originalFilename": "milano-porta-venezia.webp",
+      "path": "design/assets/interiors/milano-porta-venezia.webp",
+      "category": "interiors",
+      "subject": "Salotto di Porta Venezia con divano avorio, tavolino in pietra e finestre sulla strada.",
+      "width": 1448,
+      "height": 1086,
+      "aspectRatio": "1448/1086",
+      "bytes": 195256,
+      "sha256": "433b5870cbd6f823a9e5dd6bc03bbd3d02f0487633cdb4f971886be8bae4c087",
+      "source": "BELLA-VITA-WebP-Assets.zip",
+      "intendedScreens": [
+        "Home di Porta Venezia",
+        "Selettore sedi",
+        "Benvenuto",
+        "Atmosfera nelle schede pedicure e rituale mani"
+      ],
+      "displayExamplesCssPx": [
+        "390 × 290",
+        "720 × 500",
+        "1440 × 620"
+      ],
+      "recommendedCrop": "Mantenere il tavolino e la finestra; usare il centro-destra nel taglio verticale.",
+      "focalPointPercent": {
+        "x": 62,
+        "y": 55
+      },
+      "alt": {
+        "it": "Salotto di Porta Venezia con divano avorio, tavolino in pietra e finestre sulla strada.",
+        "en": "Porta Venezia lounge with an ivory sofa, stone table and street-facing windows."
+      },
+      "usageStatus": "Selezionata per il prototipo locale",
+      "runtimePath": "apps/web/public/editorial/venezia.webp",
+      "derivatives": [
+        {
+          "path": "apps/web/public/editorial/venezia-160.webp",
+          "width": 160,
+          "height": 120,
+          "bytes": 5508
+        },
+        {
+          "path": "apps/web/public/editorial/venezia-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 33552
+        },
+        {
+          "path": "apps/web/public/editorial/venezia-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 78144
+        }
+      ]
+    },
+    {
+      "id": "facial",
+      "originalFilename": "facial-luminosita.webp",
+      "path": "design/assets/treatments/facial-luminosita.webp",
+      "category": "treatments",
+      "subject": "Una specialista stende una maschera sulla guancia con un pennello piatto.",
+      "width": 1122,
+      "height": 1402,
+      "aspectRatio": "1122/1402",
+      "bytes": 136940,
+      "sha256": "fc2c22efb307d02088ee59c284a239bfbd4d5b113b773bd565c1a9fdfeefb738",
+      "source": "BELLA-VITA-WebP-Assets.zip",
+      "intendedScreens": [
+        "Catalogo viso",
+        "Scheda trattamento",
+        "Riepilogo prenotazione"
+      ],
+      "displayExamplesCssPx": [
+        "160 × 200",
+        "390 × 400",
+        "720 × 500"
+      ],
+      "recommendedCrop": "Ritagliare intorno a viso e pennello; preservare il gesto del trattamento.",
+      "focalPointPercent": {
+        "x": 48,
+        "y": 48
+      },
+      "alt": {
+        "it": "Una specialista stende una maschera sulla guancia con un pennello piatto.",
+        "en": "A specialist applies a face mask to a cheek with a flat brush."
+      },
+      "usageStatus": "Selezionata per il prototipo locale",
+      "runtimePath": "apps/web/public/editorial/facial.webp",
+      "derivatives": [
+        {
+          "path": "apps/web/public/editorial/facial-160.webp",
+          "width": 160,
+          "height": 200,
+          "bytes": 6392
+        },
+        {
+          "path": "apps/web/public/editorial/facial-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 29966
+        },
+        {
+          "path": "apps/web/public/editorial/facial-800.webp",
+          "width": 800,
+          "height": 1000,
+          "bytes": 61436
+        }
+      ]
+    },
+    {
+      "id": "massage",
+      "originalFilename": "hot-stone-massage.webp",
+      "path": "design/assets/treatments/hot-stone-massage.webp",
+      "category": "treatments",
+      "subject": "Pietre scure sul dorso durante un massaggio con olio caldo.",
+      "width": 1122,
+      "height": 1402,
+      "aspectRatio": "1122/1402",
+      "bytes": 160802,
+      "sha256": "19dd9db60fb7ebd7c64852da06087ea85a5ba37fa3261de51db00e0ff67c627f",
+      "source": "BELLA-VITA-WebP-Assets.zip",
+      "intendedScreens": [
+        "Catalogo massaggi",
+        "Scheda trattamento",
+        "Riepilogo prenotazione"
+      ],
+      "displayExamplesCssPx": [
+        "160 × 200",
+        "390 × 400",
+        "720 × 500"
+      ],
+      "recommendedCrop": "Nelle miniature inquadrare pietre, mani e schiena al centro.",
+      "focalPointPercent": {
+        "x": 55,
+        "y": 49
+      },
+      "alt": {
+        "it": "Pietre scure sul dorso durante un massaggio con olio caldo.",
+        "en": "Dark stones on a client’s back during a warm oil massage."
+      },
+      "usageStatus": "Selezionata per il prototipo locale",
+      "runtimePath": "apps/web/public/editorial/massage.webp",
+      "derivatives": [
+        {
+          "path": "apps/web/public/editorial/massage-160.webp",
+          "width": 160,
+          "height": 200,
+          "bytes": 8226
+        },
+        {
+          "path": "apps/web/public/editorial/massage-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 38784
+        },
+        {
+          "path": "apps/web/public/editorial/massage-800.webp",
+          "width": 800,
+          "height": 1000,
+          "bytes": 76400
+        }
+      ]
+    },
+    {
+      "id": "hair",
+      "originalFilename": "hair-styling.webp",
+      "path": "design/assets/treatments/hair-styling.webp",
+      "category": "treatments",
+      "subject": "Una spazzola modella le onde dei capelli castani accanto al profilo della cliente.",
+      "width": 1122,
+      "height": 1402,
+      "aspectRatio": "1122/1402",
+      "bytes": 161672,
+      "sha256": "95f89844586eb3ce40f4b506dfb53b05eb0e3ca2f39bd8e6191e9ac53f8b35bc",
+      "source": "BELLA-VITA-WebP-Assets.zip",
+      "intendedScreens": [
+        "Catalogo capelli",
+        "Scheda trattamento",
+        "Riepilogo prenotazione"
+      ],
+      "displayExamplesCssPx": [
+        "160 × 200",
+        "390 × 400",
+        "720 × 500"
+      ],
+      "recommendedCrop": "Conservare il movimento dei capelli e la spazzola sulla sinistra.",
+      "focalPointPercent": {
+        "x": 50,
+        "y": 47
+      },
+      "alt": {
+        "it": "Una spazzola modella le onde dei capelli castani accanto al profilo della cliente.",
+        "en": "A stylist brushes long chestnut waves beside the client’s profile."
+      },
+      "usageStatus": "Selezionata per il prototipo locale",
+      "runtimePath": "apps/web/public/editorial/hair.webp",
+      "derivatives": [
+        {
+          "path": "apps/web/public/editorial/hair-160.webp",
+          "width": 160,
+          "height": 200,
+          "bytes": 7204
+        },
+        {
+          "path": "apps/web/public/editorial/hair-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 34098
+        },
+        {
+          "path": "apps/web/public/editorial/hair-800.webp",
+          "width": 800,
+          "height": 1000,
+          "bytes": 73842
+        }
+      ]
+    },
+    {
+      "id": "nails",
+      "originalFilename": "manicure.webp",
+      "path": "design/assets/treatments/manicure.webp",
+      "category": "treatments",
+      "subject": "La professionista lima un’unghia naturale sulla mano appoggiata al lino.",
+      "width": 1122,
+      "height": 1402,
+      "aspectRatio": "1122/1402",
+      "bytes": 141226,
+      "sha256": "ca2821f7376b2c0eac6157eb7133c58470c27e24ea257cffb03a21e05ef6ae58",
+      "source": "BELLA-VITA-WebP-Assets.zip",
+      "intendedScreens": [
+        "Catalogo mani",
+        "Scheda trattamento",
+        "Riepilogo prenotazione"
+      ],
+      "displayExamplesCssPx": [
+        "160 × 200",
+        "390 × 400",
+        "720 × 500"
+      ],
+      "recommendedCrop": "Favorire l’incontro fra le dita e la lima al centro.",
+      "focalPointPercent": {
+        "x": 48,
+        "y": 51
+      },
+      "alt": {
+        "it": "La professionista lima un’unghia naturale sulla mano appoggiata al lino.",
+        "en": "A manicurist files a natural nail on a hand resting on linen."
+      },
+      "usageStatus": "Selezionata per il prototipo locale",
+      "runtimePath": "apps/web/public/editorial/nails.webp",
+      "derivatives": [
+        {
+          "path": "apps/web/public/editorial/nails-160.webp",
+          "width": 160,
+          "height": 200,
+          "bytes": 6414
+        },
+        {
+          "path": "apps/web/public/editorial/nails-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 30508
+        },
+        {
+          "path": "apps/web/public/editorial/nails-800.webp",
+          "width": 800,
+          "height": 1000,
+          "bytes": 65632
+        }
+      ]
+    },
+    {
+      "id": "specialist",
+      "originalFilename": "specialist-01.webp",
+      "path": "design/assets/specialists/specialist-01.webp",
+      "category": "specialists",
+      "subject": "Sofia Bianchi in divisa verde nell’atelier di Brera.",
+      "width": 1122,
+      "height": 1402,
+      "aspectRatio": "1122/1402",
+      "bytes": 101968,
+      "sha256": "616baa56dd8fa6215a505da3ed49ca090405ec955e9ed17f4d26c2b6f15a6556",
+      "source": "BELLA-VITA-WebP-Assets.zip",
+      "intendedScreens": [
+        "Selezione e profilo di Sofia Bianchi",
+        "Anteprima dei professionisti",
+        "Team e scheda appuntamento di Sofia"
+      ],
+      "displayExamplesCssPx": [
+        "48 × 48",
+        "80 × 80",
+        "240 × 300"
+      ],
+      "recommendedCrop": "Per il volto mantenere il terzo superiore. Lasciare visibili le spalle nei ritagli quadrati.",
+      "focalPointPercent": {
+        "x": 50,
+        "y": 22
+      },
+      "alt": {
+        "it": "Sofia Bianchi in divisa verde nell’atelier di Brera.",
+        "en": "Sofia Bianchi in her green uniform at the Brera atelier."
+      },
+      "usageStatus": "Selezionata per il prototipo locale",
+      "runtimePath": "apps/web/public/editorial/specialist.webp",
+      "derivatives": [
+        {
+          "path": "apps/web/public/editorial/specialist-96.webp",
+          "width": 96,
+          "height": 120,
+          "bytes": 2860
+        },
+        {
+          "path": "apps/web/public/editorial/specialist-240.webp",
+          "width": 240,
+          "height": 300,
+          "bytes": 8980
+        },
+        {
+          "path": "apps/web/public/editorial/specialist-560.webp",
+          "width": 560,
+          "height": 700,
+          "bytes": 25420
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "originalFilename": "skincare-collection.webp",
+      "path": "design/assets/products/skincare-collection.webp",
+      "category": "products",
+      "subject": "Flaconi, siero e crema su lastre di travertino in luce radente.",
+      "width": 1122,
+      "height": 1402,
+      "aspectRatio": "1122/1402",
+      "bytes": 138156,
+      "sha256": "ca5f5b4c0f65a14d4d25e318c5513bd3b670b1327501b718330a14118e169c7f",
+      "source": "BELLA-VITA-WebP-Assets.zip",
+      "intendedScreens": [
+        "Home · approfondimento sulla detersione",
+        "Detersione Delicata",
+        "Carezza Idratante"
+      ],
+      "displayExamplesCssPx": [
+        "160 × 180",
+        "350 × 240",
+        "560 × 360"
+      ],
+      "recommendedCrop": "Proteggere il flacone alto al centro e i due vasetti ai lati.",
+      "focalPointPercent": {
+        "x": 49,
+        "y": 55
+      },
+      "alt": {
+        "it": "Flaconi, siero e crema su lastre di travertino in luce radente.",
+        "en": "Bottles, serum and cream on travertine slabs in raking sunlight."
+      },
+      "usageStatus": "Selezionata per il prototipo locale",
+      "runtimePath": "apps/web/public/editorial/product.webp",
+      "derivatives": [
+        {
+          "path": "apps/web/public/editorial/product-160.webp",
+          "width": 160,
+          "height": 200,
+          "bytes": 7030
+        },
+        {
+          "path": "apps/web/public/editorial/product-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 33232
+        },
+        {
+          "path": "apps/web/public/editorial/product-800.webp",
+          "width": 800,
+          "height": 1000,
+          "bytes": 68780
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "originalFilename": "gift-card.webp",
+      "path": "design/assets/membership/gift-card.webp",
+      "category": "membership",
+      "subject": "Cofanetto verde con nastro champagne accanto a una carta regalo.",
+      "width": 1122,
+      "height": 1402,
+      "aspectRatio": "1122/1402",
+      "bytes": 174882,
+      "sha256": "b2692dfdd0da16166daf293ed41f779f143eb1f364697be4f37be9dbab0bc4b7",
+      "source": "BELLA-VITA-WebP-Assets.zip",
+      "intendedScreens": [
+        "Buono regalo del Club",
+        "Studio alternativo di fase 01.2 · Private Luxury Club"
+      ],
+      "displayExamplesCssPx": [
+        "160 × 180",
+        "350 × 240",
+        "560 × 360"
+      ],
+      "recommendedCrop": "Mantenere carta regalo e fiocco nell’area utile; evitare il taglio sul fronte della carta.",
+      "focalPointPercent": {
+        "x": 51,
+        "y": 54
+      },
+      "alt": {
+        "it": "Cofanetto verde con nastro champagne accanto a una carta regalo.",
+        "en": "Forest green gift box with a champagne ribbon beside a gift card."
+      },
+      "usageStatus": "Selezionata per il prototipo locale",
+      "runtimePath": "apps/web/public/editorial/gift.webp",
+      "derivatives": [
+        {
+          "path": "apps/web/public/editorial/gift-160.webp",
+          "width": 160,
+          "height": 200,
+          "bytes": 6326
+        },
+        {
+          "path": "apps/web/public/editorial/gift-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 34612
+        },
+        {
+          "path": "apps/web/public/editorial/gift-800.webp",
+          "width": 800,
+          "height": 1000,
+          "bytes": 77814
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "originalFilename": "wellness-ritual.webp",
+      "path": "design/assets/lifestyle/wellness-ritual.webp",
+      "category": "lifestyle",
+      "subject": "Una cliente in accappatoio tiene una tazza di tisana accanto a un ulivo.",
+      "width": 1122,
+      "height": 1402,
+      "aspectRatio": "1122/1402",
+      "bytes": 151614,
+      "sha256": "3318a5fd62793c4b73c83dca1adfeeeb82804f6b652832da659cc704653bfe6e",
+      "source": "BELLA-VITA-WebP-Assets.zip",
+      "intendedScreens": [
+        "Benvenuto",
+        "Selezione wellness",
+        "Home · sequenza editoriale"
+      ],
+      "displayExamplesCssPx": [
+        "160 × 200",
+        "390 × 400",
+        "700 × 500"
+      ],
+      "recommendedCrop": "Ricentrare su volto, mani e tazza. Conservare il contesto dell’atelier nel taglio ampio.",
+      "focalPointPercent": {
+        "x": 43,
+        "y": 41
+      },
+      "alt": {
+        "it": "Una cliente in accappatoio tiene una tazza di tisana accanto a un ulivo.",
+        "en": "A client in a robe holds a cup of herbal tea beside an olive tree."
+      },
+      "usageStatus": "Selezionata per il prototipo locale",
+      "runtimePath": "apps/web/public/editorial/lifestyle.webp",
+      "derivatives": [
+        {
+          "path": "apps/web/public/editorial/lifestyle-160.webp",
+          "width": 160,
+          "height": 200,
+          "bytes": 7874
+        },
+        {
+          "path": "apps/web/public/editorial/lifestyle-480.webp",
+          "width": 480,
+          "height": 600,
+          "bytes": 35596
+        },
+        {
+          "path": "apps/web/public/editorial/lifestyle-800.webp",
+          "width": 800,
+          "height": 1000,
+          "bytes": 70798
+        }
+      ]
+    }
+  ],
+  "retained": [
+    {
+      "id": "body",
+      "originalFilename": "body.webp",
+      "path": "apps/web/public/images/body.webp",
+      "category": "treatments",
+      "subject": "Una spazzola di legno sfiora l’avambraccio poggiato sul lino.",
+      "width": 1100,
+      "height": 733,
+      "aspectRatio": "1100/733",
+      "bytes": 69558,
+      "sha256": "c481098d93d66ddcecde187e15c668eb2d266b62dfd3b42460771b2ec24cfb6c",
+      "source": "Bella Vita, fase 01, ImageGen integrato",
+      "intendedScreens": [
+        "Catalogo corpo",
+        "Scheda trattamento",
+        "Riepilogo prenotazione"
+      ],
+      "displayExamplesCssPx": [
+        "160 × 200",
+        "390 × 350",
+        "720 × 480"
+      ],
+      "recommendedCrop": "Mantenere spazzola e avambraccio visibili insieme.",
+      "focalPointPercent": {
+        "x": 48,
+        "y": 52
+      },
+      "alt": {
+        "it": "Una spazzola di legno sfiora l’avambraccio poggiato sul lino.",
+        "en": "A wooden body brush passes over a forearm resting on linen."
+      },
+      "usageStatus": "Selezionata per il prototipo locale",
+      "runtimePath": "apps/web/public/images/body.webp",
+      "derivatives": [
+        {
+          "path": "apps/web/public/editorial/body-160.webp",
+          "width": 160,
+          "height": 107,
+          "bytes": 3562
+        },
+        {
+          "path": "apps/web/public/editorial/body-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16638
+        },
+        {
+          "path": "apps/web/public/editorial/body-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 35198
+        }
+      ]
+    }
+  ],
+  "aliases": {
+    "wellness": "lifestyle"
+  },
+  "phase013": {
+    "inventory": "Dieci originali forniti e uno scatto corpo della prima collezione verificati per hash e file distribuiti. La seconda consegna fotografica è in attesa.",
+    "staff": [
+      {
+        "employeeId": 0,
+        "employee": "Sofia Bianchi",
+        "branch": "Milano Brera",
+        "photoId": "specialist",
+        "status": "Supplied"
+      },
+      {
+        "employeeId": 1,
+        "employee": "Luca Moretti",
+        "branch": "Milano Brera",
+        "photoId": null,
+        "status": "Initials pending unique portrait"
+      },
+      {
+        "employeeId": 2,
+        "employee": "Chiara Ferrari",
+        "branch": "Milano Brera",
+        "photoId": null,
+        "status": "Initials pending unique portrait"
+      },
+      {
+        "employeeId": 3,
+        "employee": "Elena Conti",
+        "branch": "Milano Brera",
+        "photoId": null,
+        "status": "Initials pending unique portrait"
+      },
+      {
+        "employeeId": 4,
+        "employee": "Martina Romano",
+        "branch": "Milano Porta Venezia",
+        "photoId": null,
+        "status": "Initials pending unique portrait"
+      },
+      {
+        "employeeId": 5,
+        "employee": "Andrea Villa",
+        "branch": "Milano Porta Venezia",
+        "photoId": null,
+        "status": "Initials pending unique portrait"
+      },
+      {
+        "employeeId": 6,
+        "employee": "Alice Greco",
+        "branch": "Milano Porta Venezia",
+        "photoId": null,
+        "status": "Initials pending unique portrait"
+      },
+      {
+        "employeeId": 7,
+        "employee": "Livia Riva",
+        "branch": "Milano Porta Venezia",
+        "photoId": null,
+        "status": "Initials pending unique portrait"
+      }
+    ],
+    "treatments": [
+      {
+        "serviceId": "s1",
+        "name": "Rituale Viso Luminosità",
+        "photoId": "facial",
+        "usage": "Treatment-specific"
+      },
+      {
+        "serviceId": "s2",
+        "name": "Massaggio Pietre Calde",
+        "photoId": "massage",
+        "usage": "Treatment-specific"
+      },
+      {
+        "serviceId": "s3",
+        "name": "Piega Signature",
+        "photoId": "hair",
+        "usage": "Treatment-specific"
+      },
+      {
+        "serviceId": "s4",
+        "name": "Scrub al Sale Marino",
+        "photoId": "body",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s5",
+        "name": "Manicure Essenziale",
+        "photoId": "nails",
+        "usage": "Treatment-specific"
+      },
+      {
+        "serviceId": "s6",
+        "name": "Rituale del Vapore",
+        "photoId": "wellness",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s7",
+        "name": "Detersione Delicata",
+        "photoId": "product",
+        "usage": "Interim skincare still life"
+      },
+      {
+        "serviceId": "s8",
+        "name": "Carezza Idratante",
+        "photoId": "product",
+        "usage": "Interim skincare still life"
+      },
+      {
+        "serviceId": "s9",
+        "name": "Rituale Contorno Occhi",
+        "photoId": "hero",
+        "usage": "Interim studio atmosphere"
+      },
+      {
+        "serviceId": "s10",
+        "name": "Massaggio al Bergamotto",
+        "photoId": "massage",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s11",
+        "name": "Massaggio Rilassante",
+        "photoId": "massage",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s12",
+        "name": "Distensione Schiena",
+        "photoId": "massage",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s13",
+        "name": "Taglio Sartoriale",
+        "photoId": "hair",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s14",
+        "name": "Riflessi di Luce",
+        "photoId": "hair",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s15",
+        "name": "Impacco Nutriente",
+        "photoId": "hair",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s16",
+        "name": "Avvolgimento al Tè",
+        "photoId": "body",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s17",
+        "name": "Rituale al Burro di Karité",
+        "photoId": "body",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s18",
+        "name": "Esfoliazione alla Seta",
+        "photoId": "body",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s19",
+        "name": "Pedicure alla Menta",
+        "photoId": "venezia",
+        "usage": "Interim studio atmosphere"
+      },
+      {
+        "serviceId": "s20",
+        "name": "Smalto Naturale",
+        "photoId": "nails",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s21",
+        "name": "Rituale Mani di Seta",
+        "photoId": "venezia",
+        "usage": "Interim studio atmosphere"
+      },
+      {
+        "serviceId": "s22",
+        "name": "Pausa in Hammam",
+        "photoId": "wellness",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s23",
+        "name": "Bagno Aromatico",
+        "photoId": "wellness",
+        "usage": "Family editorial illustration"
+      },
+      {
+        "serviceId": "s24",
+        "name": "Rituale della Quiete",
+        "photoId": "wellness",
+        "usage": "Family editorial illustration"
+      }
+    ],
+    "rewardPhotography": "I premi r1, r2 e r3 usano simboli di categoria e testo. La fotografia gift illustra soltanto il credito regalo nel Club. La tessera e la sua vista dimostrativa utilizzano testo e linee vettoriali.",
+    "requestedSubjects": [
+      "Seven unique staff portraits",
+      "Additional cleansing facial",
+      "Eye care",
+      "Body exfoliation",
+      "Hand massage",
+      "Hydration facial",
+      "Hair-care product",
+      "Additional editorial wellness scenes"
+    ],
+    "requestBrief": "docs/design/missing-assets.md"
+  }
+}

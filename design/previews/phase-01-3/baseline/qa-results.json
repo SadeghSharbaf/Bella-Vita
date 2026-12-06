@@ -1,0 +1,251 @@
+{
+  "captures": [
+    {
+      "file": "staff-calendar-desktop.webp",
+      "width": 1440,
+      "height": 900,
+      "route": "#calendar"
+    },
+    {
+      "file": "membership-card-mobile.webp",
+      "width": 390,
+      "height": 844,
+      "route": "#club"
+    }
+  ],
+  "layouts": [
+    {
+      "page": "staff-calendar-desktop",
+      "width": 1440,
+      "height": 900,
+      "pageWidth": 1425,
+      "viewport": 1440,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Calendario"
+      ],
+      "visibleImages": []
+    },
+    {
+      "page": "membership-card-mobile",
+      "width": 390,
+      "height": 844,
+      "pageWidth": 390,
+      "viewport": 390,
+      "smallVisibleTargets": [],
+      "headings": [
+        "Bella Vita Club."
+      ],
+      "visibleImages": [
+        {
+          "file": "gift-480.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "nails-160.webp",
+          "loaded": true,
+          "alt": true
+        },
+        {
+          "file": "product-480.webp",
+          "loaded": true,
+          "alt": true
+        }
+      ]
+    }
+  ],
+  "audits": [],
+  "checks": [],
+  "performance": {
+    "context": "Cold fresh Chrome profile, local loopback, mobile viewport 390x844, DPR 1, no network/CPU throttling",
+    "domContentLoadedMs": 62.199999928474426,
+    "loadEventMs": 150.69999992847443,
+    "observedMs": 547,
+    "lcpAtObservationMs": 144,
+    "layoutShiftSumAtObservation": 0,
+    "paint": [
+      {
+        "name": "first-paint",
+        "ms": 36
+      },
+      {
+        "name": "first-contentful-paint",
+        "ms": 136
+      }
+    ],
+    "resources": [
+      {
+        "path": "/fonts.css",
+        "encodedBytes": 691,
+        "durationMs": 10.9,
+        "kind": "link"
+      },
+      {
+        "path": "/tokens.css",
+        "encodedBytes": 2322,
+        "durationMs": 11.4,
+        "kind": "link"
+      },
+      {
+        "path": "/styles.css",
+        "encodedBytes": 36809,
+        "durationMs": 12.3,
+        "kind": "link"
+      },
+      {
+        "path": "/atelier.css",
+        "encodedBytes": 29979,
+        "durationMs": 12,
+        "kind": "link"
+      },
+      {
+        "path": "/lounge.css",
+        "encodedBytes": 17164,
+        "durationMs": 14.8,
+        "kind": "link"
+      },
+      {
+        "path": "/operations.css",
+        "encodedBytes": 12580,
+        "durationMs": 15.1,
+        "kind": "link"
+      },
+      {
+        "path": "/app.js",
+        "encodedBytes": 16364,
+        "durationMs": 15,
+        "kind": "script"
+      },
+      {
+        "path": "/ui.js",
+        "encodedBytes": 5703,
+        "durationMs": 3.9,
+        "kind": "script"
+      },
+      {
+        "path": "/customer.js",
+        "encodedBytes": 10643,
+        "durationMs": 4.4,
+        "kind": "script"
+      },
+      {
+        "path": "/booking.js",
+        "encodedBytes": 8998,
+        "durationMs": 4.5,
+        "kind": "script"
+      },
+      {
+        "path": "/calendar-file.js",
+        "encodedBytes": 1419,
+        "durationMs": 4.3,
+        "kind": "script"
+      },
+      {
+        "path": "/lounge.js",
+        "encodedBytes": 8797,
+        "durationMs": 5.7,
+        "kind": "script"
+      },
+      {
+        "path": "/studio.js",
+        "encodedBytes": 18541,
+        "durationMs": 5.5,
+        "kind": "script"
+      },
+      {
+        "path": "/catalogue.js",
+        "encodedBytes": 5122,
+        "durationMs": 7.8,
+        "kind": "script"
+      },
+      {
+        "path": "/model.js",
+        "encodedBytes": 4542,
+        "durationMs": 8,
+        "kind": "script"
+      },
+      {
+        "path": "/photographs.js",
+        "encodedBytes": 4231,
+        "durationMs": 4.8,
+        "kind": "script"
+      },
+      {
+        "path": "/locales.js",
+        "encodedBytes": 15765,
+        "durationMs": 5,
+        "kind": "script"
+      },
+      {
+        "path": "/icons.js",
+        "encodedBytes": 3869,
+        "durationMs": 4.7,
+        "kind": "script"
+      },
+      {
+        "path": "/lounge-copy.js",
+        "encodedBytes": 1186,
+        "durationMs": 3.7,
+        "kind": "script"
+      },
+      {
+        "path": "/public/editorial/hero-480.webp",
+        "encodedBytes": 26374,
+        "durationMs": 3.3,
+        "kind": "img"
+      },
+      {
+        "path": "/public/fonts/manrope-latin-normal.woff2",
+        "encodedBytes": 24836,
+        "durationMs": 3,
+        "kind": "css"
+      },
+      {
+        "path": "/public/fonts/cormorant-garamond-latin-normal.woff2",
+        "encodedBytes": 37640,
+        "durationMs": 72.4,
+        "kind": "css"
+      },
+      {
+        "path": "/public/fonts/cormorant-garamond-latin-italic.woff2",
+        "encodedBytes": 39260,
+        "durationMs": 70.5,
+        "kind": "css"
+      },
+      {
+        "path": "/public/editorial/facial-480.webp",
+        "encodedBytes": 29966,
+        "durationMs": 6.1,
+        "kind": "img"
+      },
+      {
+        "path": "/public/editorial/massage-160.webp",
+        "encodedBytes": 8226,
+        "durationMs": 7.2,
+        "kind": "img"
+      },
+      {
+        "path": "/public/editorial/product-160.webp",
+        "encodedBytes": 7030,
+        "durationMs": 8.7,
+        "kind": "img"
+      },
+      {
+        "path": "/public/editorial/hair-160.webp",
+        "encodedBytes": 7204,
+        "durationMs": 9.6,
+        "kind": "img"
+      },
+      {
+        "path": "/public/brand.svg",
+        "encodedBytes": 364,
+        "durationMs": 3.3,
+        "kind": "other"
+      }
+    ]
+  },
+  "errors": [],
+  "geometryIssues": [],
+  "browser": "Chrome/158.0.8127.108"
+}

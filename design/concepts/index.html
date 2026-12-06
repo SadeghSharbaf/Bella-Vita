@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F1E8">
+  <title>Direzioni visive · BELLA VITA</title>
+  <link rel="stylesheet" href="./board.css">
+  <script>
+    // The local review server mounts the web app at /. Opening the source file
+    // directly uses the same local assets from the monorepo instead.
+    const assetBase = new URL(location.protocol === 'file:' ? '../../apps/web/' : '../../', location.href);
+    const base = document.createElement('base');
+    base.href = assetBase.href;
+    document.head.append(base);
+  </script>
+  <link rel="stylesheet" href="fonts.css">
+</head>
+<body>
+  <header class="masthead">
+    <span class="wordmark">Bella Vita</span>
+    <span>Studio di direzione artistica</span>
+  </header>
+  <main>
+    <h1>Tre modi di vivere <i>Bella Vita.</i></h1>
+    <p class="intro">La stessa casa milanese, attraverso la luce degli interni, il tatto della pelle e l’intimità del club.</p>
+    <section class="directions" aria-label="Tre proposte per la schermata iniziale">
+      <article>
+        <div class="frame editorial">
+          <div class="minihead"><span class="wordmark">Bella Vita</span><span>Milano</span></div>
+          <div class="ed-photo">
+            <img src="public/images/hero.webp" alt="Interno caldo della casa milanese">
+            <div class="shade"></div>
+            <div class="on-photo"><small>Ciao, Giulia.</small><h2>Il tuo momento<br>di <i>bellezza.</i></h2><span class="cta">Prenota ora</span></div>
+          </div>
+          <div class="vignette-bottom"><span>In primo piano</span><b>Rituali del viso</b></div>
+        </div>
+        <h3>Editorial Luxury</h3>
+        <p>La fotografia apre il racconto. La serif dà ritmo alla prima lettura, mentre il tasto di prenotazione resta vicino al titolo.</p>
+      </article>
+      <article>
+        <div class="frame modern">
+          <div class="minihead"><span class="wordmark">Bella Vita</span><span>Milano</span></div>
+          <div class="well-head"><small>Ciao, Giulia.</small><h2>Tempo per te.</h2></div>
+          <img class="well-photo" src="public/images/facial.webp" alt="Gesto di cura del viso">
+          <div class="well-action"><b>Rituale viso</b><span class="cta">Prenota ora</span></div>
+        </div>
+        <h3>Modern Wellness</h3>
+        <p>Fondo salvia chiaro, titoli sans serif e fotografia ravvicinata. Un unico trattamento occupa il centro della composizione.</p>
+      </article>
+      <article>
+        <div class="frame nocturne">
+          <div class="minihead"><span class="wordmark">Bella Vita</span><span>Milano</span></div>
+          <div class="night-main"><small>Circolo Bella Vita</small><h2>La bellezza,<br><i>in privato.</i></h2><div class="night-photo"><img src="public/images/massage.webp" alt="Dettaglio del rituale di massaggio"></div></div>
+          <div class="night-action"><span class="cta">Prenota il tuo rituale</span></div>
+        </div>
+        <h3>Dark Luxury</h3>
+        <p>Ombra d’oliva, carta calda e immagine raccolta. La tessera del club guida l’identità delle superfici più personali.</p>
+      </article>
+    </section>
+    <section class="sheet palette-sheet">
+      <div><h2>Materiali e luce</h2><p>Intonaco a calce, travertino e foglia d’ulivo. Il colore più scuro sostiene la lettura; il terracotta entra nei dettagli.</p></div>
+      <div class="swatches">
+        <div><span class="sample ivory"></span>Avorio<code>#F5F1E8</code></div>
+        <div><span class="sample sand"></span>Sabbia<code>#D6C6B3</code></div>
+        <div><span class="sample sage"></span>Salvia<code>#849582</code></div>
+        <div><span class="sample olive"></span>Oliva<code>#455644</code></div>
+        <div><span class="sample terra"></span>Terracotta<code>#A46B59</code></div>
+      </div>
+    </section>
+    <section class="sheet type-sheet">
+      <div><h2>Studio del marchio</h2><p>Tre scale d’uso per la firma del salone. Verificare sempre la leggibilità del nome alla dimensione effettiva.</p></div>
+      <div class="marks">
+        <div><span class="wordmark original">Bella Vita</span><small>Firma editoriale</small></div>
+        <div><span class="wordmark capitals">BELLA VITA</span><small>Insegna</small></div>
+        <div><span class="wordmark monogram">B<i>V</i></span><small>Monogramma del club</small></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

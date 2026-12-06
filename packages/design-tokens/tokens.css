@@ -1,0 +1,106 @@
+:root {
+  color-scheme: light;
+  --ivory: #f8f5ef;
+  --linen: #ede8df;
+  --sand: #ded1bf;
+  --sage: #77836b;
+  --olive: #344435;
+  --ink: #20251f;
+  --white: #fff;
+  --terra: #a46b59;
+  --bg: #f8f5ef;
+  --side: #f3f0e8;
+  --surface: #fffdf8;
+  --subtle: #f0ede4;
+  --selected: #e1e6d9;
+  --fg: var(--ink);
+  --muted: #62695f;
+  --rule: #dcdcd1;
+  --accent: var(--olive);
+  --on-accent: #fffdf5;
+  --gold: #dccba3;
+  --club: #344435;
+  --softgold: #f1e8d5;
+  --darkgold: #75552f;
+  --overlay: rgb(34 31 23 /0.48);
+  --hero-shade: rgb(30 28 20 /0.71);
+  --shadow: 0 12px 40px rgb(34 39 29 /0.14);
+  --clear: transparent;
+  --champagne: #a18f72;
+  --control: #73786b;
+  --cover-shade: rgb(24 30 22 / 0.82);
+  --forest-light: #4e624d;
+  --gutter: clamp(20px, 4.4vw, 86px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --success: #356043;
+  --success-bg: #e8efdf;
+  --warning: #725015;
+  --warning-bg: #f5eccc;
+  --error: #963e34;
+  --error-bg: #f8e6e1;
+  --info: #36596d;
+  --info-bg: #e5edf0;
+  --display: "Cormorant Garamond", Georgia, serif;
+  --ui: Manrope, "Segoe UI", sans-serif;
+  --display-size: clamp(3rem, 4.4vw, 4.6rem);
+  --h1: clamp(2.5rem, 3.3vw, 3.5rem);
+  --h2: 2rem;
+  --h3: 1.55rem;
+  --section: 1.125rem;
+  --body-lg: 1.125rem;
+  --body: 1rem;
+  --small: 0.875rem;
+  --caption: 0.75rem;
+  --button: 0.875rem;
+  --financial: tabular-nums;
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 20px;
+  --s6: 24px;
+  --s8: 32px;
+  --s10: 40px;
+  --s12: 48px;
+  --r1: 4px;
+  --r2: 8px;
+  --r3: 16px;
+  --motion: 160ms ease;
+  --sidebar: 220px;
+  --ring: 2px solid var(--accent);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1e241f;
+  --side: #252c25;
+  --surface: #2a322b;
+  --subtle: #333c32;
+  --selected: #404d3e;
+  --fg: #f4f1e6;
+  --muted: #bdc4b8;
+  --rule: #4c584a;
+  --accent: #c5d3b9;
+  --on-accent: #212b20;
+  --success: #c0dbba;
+  --success-bg: #374937;
+  --warning: #e8d4a3;
+  --warning-bg: #494032;
+  --error: #f5b5a8;
+  --error-bg: #513b36;
+  --info: #b5d3e3;
+  --info-bg: #334552;
+  --softgold: #4e4536;
+  --darkgold: #f1dab0;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion: 0s;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

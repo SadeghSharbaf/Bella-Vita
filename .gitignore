@@ -1,0 +1,16 @@
+dist/
+dist.incoming/
+.qa/
+node_modules/
+.env
+*.log
+.env.*
+!.env.example
+.cache/
+__pycache__/
+.vscode/
+*.local
+/design/previews/phase-01-3/release-qa/
+/BELLA-VITA-WebP-Assets.zip
+/design/previews/phase-01-2/baseline/phase-01-source.zip
+
